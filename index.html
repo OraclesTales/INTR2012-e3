@@ -1,0 +1,26 @@
+<html>
+
+<head>
+    <!-- aframe core-->
+    <script src="https://aframe.io/releases/1.7.1/aframe.min.js"></script>
+    <!-- environments -->
+    <script
+        src="https://unpkg.com/aframe-environment-component@1.5.x/dist/aframe-environment-component.min.js"></script>
+</head>
+
+<body>
+    <a-scene>
+        <a-box color="pink" position="0 2 -5" rotation="0 45 45" scale="1 1 1"
+            animation="property: object3D.position.y; to: 2.2; dir: alternate; dur: 2000; loop: true"></a-box>
+        <a-box color="purple" position="4 2 -5" rotation="0 45 45" scale="1 1 1"
+            animation="property: object3D.position.y; to: 2.2; dir: alternate; dur: 2000; loop: true"></a-box>
+        <a-sphere color="navy" position="-2 2 -6" scale="1 1 1"></a-sphere>
+        <a-cone color="gold" position="2 2 -5" scale="1 4 1"></a-cone>
+        <a-entity text="value: HELLOOOOO!!!; color: #FAFAFA; width: 5; anchor: align" position="-0.9 0.2 -3 "scale="1.5 1.5 1.5"></a-entity>
+        <a-entity gltf-model="matilda.glb" scale="0.01 0.01 0.01" position="0 0 -4"></a-entity>
+        <a-entity environment="preset: moon; dressingAmount: 200"></a-entity>
+    </a-scene>
+
+</body>
+
+</html>
